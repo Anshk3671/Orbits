@@ -1,0 +1,30 @@
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.DS_Store
+outputs/evals/*.json
+outputs/logs/*.log
+.env.fish
+.env
+AGENTS.md
+.env.fish.example
+eda-assignment
+ACFrOg*.pdf
+
+# Generated outputs
+output.txt
+iterative_inference_results.json
+
+# Personal files
+Ansh_Kumar_Resume.html
+
+# PPT generators and output
+generate_ppt_*.py
+*.pptx
+
+# Compiled PDFs (keep source .md/.tex)
+assignment/literature_review/*.pdf
+assignment/eda/*.pdf
